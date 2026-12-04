@@ -13,8 +13,11 @@ jobs:
       - name: Hello World
         run: echo "Hello World"
 
-      - name: 명령어 실행
-        run: echo "Gool Morning"
+      - name: 명령어 사용해보기
+        run: |
+            echo "Good"
+            echo "Morning"
+      
 
 
 
